@@ -171,6 +171,11 @@ jobs:
           echo GIT_HASH=${GIT_HASH} >> ${GITHUB_ENV}
           echo GIT_BRANCH=${GIT_BRANCH} >> ${GITHUB_ENV}
 
+          DEFCONFIG=$(find br-ext-*/configs/*_defconfig | grep -m1 -- "${{inputs.platform}}" || true)
+          echo "BR2_PACKAGE_ATBM603X_OPENIPC=y" >> "$DEFCONFIG"
+
+
+
           mkdir -p /tmp/ccache
           ln -s /tmp/ccache ${HOME}/.ccache
 
