@@ -173,6 +173,9 @@ jobs:
 
           DEFCONFIG=$(find br-ext-*/configs/*_defconfig | grep -m1 -- "${{inputs.platform}}" || true)
           echo "BR2_PACKAGE_ATBM603X_OPENIPC=y" >> "$DEFCONFIG"
+ 
+          echo "BR2_PACKAGE_ATBM_60XX=y" >> "$DEFCONFIG"
+          echo "BR2_PACKAGE_ATBM_60XX_OPENIPC=y" >> "$DEFCONFIG"
 
 
 
