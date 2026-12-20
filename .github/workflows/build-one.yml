@@ -176,7 +176,8 @@ jobs:
           echo "BR2_PACKAGE_ATBM_WIFI=y" >> "$DEFCONFIG"
           echo "BR2_PACKAGE_ATBM_WIFI_MODEL_603X=y" >> "$DEFCONFIG"
 
-
+          echo "BR2_PACKAGE_RTW_HOSTAPD=y" >> "$DEFCONFIG"
+          echo "BR2_PACKAGE_RTW_HOSTAPD_DRIVER_HOSTAP=y" >> "$DEFCONFIG"
 
 
 
